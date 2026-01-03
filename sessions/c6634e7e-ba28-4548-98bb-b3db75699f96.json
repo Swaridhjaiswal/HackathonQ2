@@ -1,0 +1,79 @@
+{
+  "session_id": "c6634e7e-ba28-4548-98bb-b3db75699f96",
+  "candidate_name": "Swaridh Jaiswal",
+  "job_title": "Artificial Intelligence ",
+  "resume_text": "Swaridh Jaiswal\nMob: 7588747229 \u2014 /envel\u2322peswaridhjaiswal03@gmail.com \u2014 /linkedinlinkedin.com/in/swaridh-jaiswal-576336278/ \u2014 /githubgithub.com/Swaridhjaiswal\nSummary\u2014Electronics Engineer with hands-on experience as an AI Intern and Data Analyst, skilled in Machine Learning,\nLLMs, RAG systems, FastAPI, and IoT development. Built real-world projects including RAG chatbots, sign-language avatar\nsystems, and smart home automation solutions. Passionate about combining electronics, software, and AI to create impactful\napplications.\nTechnical Skills\n\u2022Programming Languages:Python\n\u2022Machine Learning & Deep Learning:TensorFlow, PyTorch, Scikit-learn, CNNs, Transformers\n\u2022Natural Language Processing (NLP) & LLMs:BERT, Gemma-7B, LangChain, Retrieval-Augmented Generation (RAG),\nPrompt Engineering\n\u2022Computer Vision:OpenCV, YOLOv8, Optical Character Recognition (OCR)\n\u2022APIs, Frameworks & Tools:FastAPI, Agentic AI, Dialogflow CX, Websockets, Microsoft Copilot, Docker\n\u2022Cloud, DevOps & Databases:Google Cloud Platform (GCP), MySQL, Redis, Vector DB\nExperience\nAI Intern \u2014 Neurify Technologies, Bangalore March 2025 \u2013 June 2025\n\u2022 Worked in the core AI team to develop aRetrieval-Augmented Generation (RAG) chatbot, improving response relevance\nand retrieval efficiency.\n\u2022 Gained hands-on experience withLarge Language Models (LLMs),vector databases, and modernAI architectureswhile\ncontributing to production-focused prototypes.\n\u2022 Collaborated with the team to integrateFastAPI,Redis, andCeleryfor scalable backend operations and real-time\ncommunication.\n\u2022 Contributed to the development of intelligent conversational systems by refiningmodel prompts, enhancingretrieval\nlogic, and testing system performance.\nData Analyst Intern \u2014 Texas A&M University April 2023 \u2013 June 2023\n\u2022 Processed and annotatedreal-time sports player data, enabling cleaner model inputs and improving dataset quality for\ndownstreamML tasks.\n\u2022 Assisted in developing aYOLO-based real-time player tracking system, improving detection accuracy and enabling\ninstant insights for performance analysis.\n\u2022 Optimizeddata preprocessing pipelines, reducing noise and inconsistencies, and improving model training stability by\n30%.\n\u2022 Collaborated with the research team to fine-tunemachine learning algorithms, achieving higher prediction consistency\nacross live match data.\nProjects\nAvatar Based Sign Language Video Generation\n\u2022 Developed anAI-driven ISL avatar generation systemusingTransformer-based modelsto convert spoken language to\ntext and map it to sign-language sequences.\n\u2022 Integrated a structuredISL video databasewith Transformer outputs to generate accurate avatar gestures for accessibility.\nDisease Prediction Website\n\u2022 Built adeep learning\u2013based disease prediction systemusing symptom inputs to improve classification reliability and\naccessibility.\n\u2022 Implemented optimizedML/DL preprocessing pipelinesfor faster inference and cleaner model inputs.\n\u2022 Developed a user-friendly full-stack platform with streamlined categorization and provider registration.\nEducation\nMIT Academy of Engineering Pune, MH\nB.Tech in Electronics Engineering7.63 CGPA Dec 2021 - May 2025",
+  "job_description": "Job Title: AI/ML Engineer (Fresher)\nLocation: [Pune / Onsite]\nEmployment Type: Full-Time\nExperience Required: 0\u20131 Year (Freshers Welcome)\n\nJob Summary:\nWe are seeking a passionate and self-motivated AI/ML Engineer to join our team. As a fresher, you will work alongside experienced professionals to build, train, and deploy machine learning models for real-world applications. This is an excellent opportunity for recent graduates who want to kickstart their career in AI and Machine Learning.\n\nKey Responsibilities:\nAssist in collecting, preprocessing, and analyzing structured and unstructured data.\n\nSupport in building and training machine learning and deep learning models.\n\nCollaborate with data scientists and software developers to integrate models into applications.\n\nConduct model evaluation, tuning, and performance improvement.\n\nStay up-to-date with the latest research and development in AI/ML technologies.\n\nHelp in preparing technical documentation and reports.\n\nRequired Skills:\nSolid understanding of Machine Learning, Deep Learning, and AI fundamentals.\n\nProficiency in Python and familiarity with libraries like NumPy, Pandas, Scikit-learn, TensorFlow, or PyTorch.\n\nKnowledge of data preprocessing, feature engineering, and model evaluation techniques.\n\nFamiliarity with version control systems like Git.\n\nStrong problem-solving and analytical thinking skills.\n\nGood communication and teamwork abilities.\n\nPreferred Qualifications:\nBachelor\u2019s degree in Computer Science, Data Science, AI, or related fields.\n\nAcademic or personal projects in AI/ML.\n\nParticipation in hackathons, open-source contributions, or Kaggle competitions is a plus.\n\n",
+  "created_at": "2026-01-03T13:23:11.671106",
+  "status": "completed",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Tell me about yourself and your professional background.",
+      "type": "behavioral",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "What interests you most about this role?",
+      "type": "behavioral",
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "Describe a challenging project you've worked on.",
+      "type": "behavioral",
+      "difficulty": "medium"
+    }
+  ],
+  "conversation": [
+    {
+      "question_id": 1,
+      "question": "Tell me about yourself and your professional background.",
+      "answer": "Skipped",
+      "timestamp": "2026-01-03T13:23:43.891681"
+    },
+    {
+      "question_id": 1,
+      "question": "Tell me about yourself and your professional background.",
+      "answer": "No answer provided",
+      "timestamp": "2026-01-03T13:23:43.904534"
+    },
+    {
+      "question_id": 2,
+      "question": "What interests you most about this role?",
+      "answer": "Skipped",
+      "timestamp": "2026-01-03T13:23:55.840219"
+    },
+    {
+      "question_id": 2,
+      "question": "What interests you most about this role?",
+      "answer": "No answer provided",
+      "timestamp": "2026-01-03T13:23:55.851470"
+    }
+  ],
+  "current_question_index": 4,
+  "analysis": {
+    "overall_score": 75,
+    "category_scores": {
+      "technical_skills": 75,
+      "communication": 80,
+      "problem_solving": 70,
+      "cultural_fit": 75,
+      "experience_relevance": 75
+    },
+    "strengths": [
+      "Clear communication",
+      "Relevant experience"
+    ],
+    "areas_for_improvement": [
+      "Technical depth",
+      "Specific examples"
+    ],
+    "detailed_feedback": "The candidate showed good communication skills and relevant experience. However, more technical depth and specific examples would strengthen their responses.",
+    "recommendation": "maybe",
+    "confidence_level": 70
+  },
+  "updated_at": "2026-01-03T13:24:04.487320",
+  "completed_at": "2026-01-03T13:24:04.487320"
+}
